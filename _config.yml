@@ -1,0 +1,12 @@
+title: Reinforcement Learning Notes
+description: 赵世钰《强化学习的数学原理》学习笔记
+author: TU Shenghao
+theme: minima
+url: "https://shenghaotu81-droid.github.io"
+baseurl: "/reinforcement-learning-notes"
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+exclude:
+  - README.md
+  - LICENSE
