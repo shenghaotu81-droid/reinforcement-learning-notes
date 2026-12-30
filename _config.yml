@@ -10,4 +10,3 @@ kramdown:
 exclude:
   - README.md
   - LICENSE
-header_pages: []
